@@ -27,6 +27,10 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 * [Frameworks](#frameworks)
 * [Tips & Tricks](#tips-and-tricks)
 
+## What's new — 2026-12-02 — Portfolio sync
+
+- **2026-12-02**: Synchronized fork status with the [MLKBLK-IT ecosystem](https://github.com/MlkBlk-IT) portfolio refresh.
+
 ## What is MCP?
 
 [MCP](https://modelcontextprotocol.io/) is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP servers that extend AI capabilities through file access, database connections, API integrations, and other contextual services.
