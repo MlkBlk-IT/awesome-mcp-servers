@@ -1,6 +1,11 @@
 [![ไทย](https://img.shields.io/badge/Thai-Click-blue)](README-th.md)
 <p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/awesome-mcp-servers/main/docs/mlkblk-banner-v2.svg" width="100%" alt="Awesome MCP Servers — MLKBLK-IT" /></p>
 
+<p align="center">
+  <a href="https://github.com/MlkBlk-IT/awesome-mcp-servers/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/awesome-mcp-servers/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=22c55e" alt="Downloads" /></a>
+  <a href="https://github.com/MlkBlk-IT/awesome-mcp-servers"><img src="https://komarev.com/ghpvc/?username=MlkBlk-IT-awesome-mcp-servers&style=for-the-badge&color=0ea5e9&label=PAGE+VIEWS&labelColor=0b1f4d" alt="Page Views" /></a>
+</p>
+
 [![English](https://img.shields.io/badge/English-Click-yellow)](README.md)
 [![繁體中文](https://img.shields.io/badge/繁體中文-點擊查看-orange)](README-zh_TW.md)
 [![简体中文](https://img.shields.io/badge/简体中文-点击查看-orange)](README-zh.md)
