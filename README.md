@@ -1,9 +1,9 @@
 [![ไทย](https://img.shields.io/badge/Thai-Click-blue)](README-th.md)
-<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/awesome-mcp-servers/main/docs/mlkblk-banner-v2.svg" width="100%" alt="Awesome MCP Servers — MLKBLK-IT" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v8.svg" width="100%" alt="Awesome MCP Servers — MLKBLK-IT" /></p>
 
 <p align="center">
-  <a href="https://github.com/MlkBlk-IT/awesome-mcp-servers/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/awesome-mcp-servers/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=22c55e" alt="Downloads" /></a>
-  <a href="https://github.com/MlkBlk-IT/awesome-mcp-servers"><img src="https://komarev.com/ghpvc/?username=MlkBlk-IT-awesome-mcp-servers&style=for-the-badge&color=0ea5e9&label=PAGE+VIEWS&labelColor=0b1f4d" alt="Page Views" /></a>
+  <a href="https://github.com/MlkBlk-IT/awesome-mcp-servers/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/awesome-mcp-servers/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=34a853" alt="Downloads" /></a>
+  <a href="https://github.com/MlkBlk-IT/awesome-mcp-servers"><img src="https://komarev.com/ghpvc/?username=MlkBlk-IT-awesome-mcp-servers&style=for-the-badge&color=4285f4&label=PAGE+VIEWS&labelColor=0b1f4d" alt="Page Views" /></a>
 </p>
 
 [![English](https://img.shields.io/badge/English-Click-yellow)](README.md)
@@ -13,7 +13,7 @@
 [![한국어](https://img.shields.io/badge/한국어-클릭-yellow)](README-ko.md)
 [![Português Brasileiro](https://img.shields.io/badge/Português_Brasileiro-Clique-green)](README-pt_BR.md)
 [![Discord](https://img.shields.io/discord/1312302100125843476?logo=discord&label=discord)](https://glama.ai/mcp/discord)
-[![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/mcp?style=flat&logo=reddit&label=subreddit)](https://www.reddit.com/r/mcp/)
+[![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/mcp?style=for-the-badge&logo=reddit&label=subreddit)](https://www.reddit.com/r/mcp/)
 
 > [!IMPORTANT]
 > [ray.run](https://ray.run/) – from idea to a production-grade MCP server in under a minute! 🦜
@@ -4848,3 +4848,7 @@ Now Claude can answer questions about writing MCP servers and how they work
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
  </picture>
 </a>
+
+---
+
+<sub>Designed & orchestrated by **Malik Belkacemi ([MlkBlk-IT](https://github.com/MlkBlk-IT))** — IT student & hybrid AI systems/product builder in Montréal (CPU-only, `$0` budget, AI-assisted & runtime-verified).</sub>
